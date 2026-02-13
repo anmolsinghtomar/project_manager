@@ -1,50 +1,86 @@
-# Welcome to your Expo app 👋
+# Project Manager Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A premium, modern React Native mobile application for managing projects, tracking tasks, and documenting team contributions. Built with Expo, React Navigation, and featuring a clean, responsive UI.
 
-## Get started
+## 🚀 Features
 
-1. Install dependencies
+- **Project Dashboard**: Overview of all active, planned, and completed projects.
+- **Search & Filter**: Quickly find projects by name or status.
+- **Project Details**: Comprehensive view of description, tech stack, and notes.
+- **Task Management**: Interactive task lists with progress tracking.
+- **Team Contributions**: Document roles and responsibilities for collaborators.
+- **Local Persistence**: Data is saved locally using `AsyncStorage`.
+- **Premium UI**: Modern aesthetics with a custom design system and smooth interactions.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tech Stack
 
-2. Start the app
+- **Framework**: React Native with Expo (SDK 54)
+- **Navigation**: React Navigation (Stack & Navigation)
+- **Icons**: Expo Vector Icons (Ionicons)
+- **Storage**: @react-native-async-storage/async-storage
+- **Testing**: Jest with @testing-library/react-native
+- **Formatting**: Prettier
 
-   ```bash
-   npx expo start
-   ```
+## 📋 Getting Started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js (Late LTS recommended)
+- npm or yarn
+- Expo Go app on your mobile device (for physical testing)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Installation
 
-## Get a fresh project
+1. Install dependencies:
 
-When you're ready, run:
+    ```bash
+    npm install
+    ```
+
+2. Start the development server:
+
+    ```bash
+    npm start
+    ```
+
+3. Open the app:
+    - Scan the QR code with Expo Go (Android) or Camera (iOS).
+    - Press `a` for Android Emulator or `i` for iOS Simulator.
+
+## 🧪 Testing
+
+The project includes a comprehensive test suite covering components, screens, and storage services.
+
+Run tests:
 
 ```bash
-npm run reset-project
+npm test
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🧹 Code Style
 
-## Learn more
+We use Prettier for consistent code formatting.
 
-To learn more about developing your project with Expo, look at the following resources:
+Format code:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm run format
+```
 
-## Join the community
+## 📁 Project Structure
 
-Join our community of developers creating universal apps.
+```
+project-manager/
+├── src/
+│   ├── components/     # Reusable UI components
+│   ├── screens/        # Main application screens
+│   ├── services/       # Storage and API services
+│   ├── theme/          # Design system and theme tokens
+│   └── __tests__/      # Jest unit tests
+├── App.js              # Entry point & Navigation setup
+└── jest.setup.js       # Test environment configuration
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📄 License
+
+MIT

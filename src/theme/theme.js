@@ -1,16 +1,18 @@
 export const theme = {
     colors: {
-        primary: '#007AFF',
-        darkBlue: '#1A3A52',
-        success: '#34C759',
-        warning: '#FF9500',
-        neutralGray: '#8E8E93',
-        error: '#FF3B30',
-        background: '#F5F5F5',
+        primary: '#2563EB', // Vibrant Blue
+        secondary: '#10B981', // Emerald Green
+        darkBlue: '#1E293B', // Slate 800
+        background: '#F8FAFC', // Slate 50
         card: '#FFFFFF',
-        border: '#E0E0E0',
-        textPrimary: '#1A1A1A',
-        textSecondary: '#666666',
+        textPrimary: '#0F172A', // Slate 900
+        textSecondary: '#64748B', // Slate 500
+        border: '#E2E8F0', // Slate 200
+        error: '#EF4444', // Red 500
+        success: '#22C55E', // Green 500
+        warning: '#F59E0B', // Amber 500
+        info: '#3B82F6', // Blue 500
+        neutral: '#94A3B8', // Slate 400
     },
     spacing: {
         xs: 4,
@@ -22,12 +24,14 @@ export const theme = {
     },
     typography: {
         headlineLarge: {
-            fontSize: 28,
-            fontWeight: '700',
+            fontSize: 32,
+            fontWeight: '800',
+            letterSpacing: -0.5,
         },
         headlineMedium: {
-            fontSize: 22,
+            fontSize: 24,
             fontWeight: '700',
+            letterSpacing: -0.25,
         },
         title: {
             fontSize: 18,
@@ -36,20 +40,44 @@ export const theme = {
         body: {
             fontSize: 16,
             fontWeight: '400',
+            lineHeight: 24,
         },
         caption: {
             fontSize: 14,
-            fontWeight: '400',
+            fontWeight: '500',
         },
         small: {
             fontSize: 12,
-            fontWeight: '400',
+            fontWeight: '500',
         },
     },
     borderRadius: {
-        small: 8,
+        small: 6,
         medium: 12,
-        large: 16,
-        full: 100,
-    }
+        large: 20,
+        full: 9999,
+    },
+    shadows: {
+        small: {
+            shadowColor: '#64748B',
+            shadowOffset: { width: 0, height: 1 },
+            shadowOpacity: 0.05,
+            shadowRadius: 2,
+            elevation: 1,
+        },
+        medium: {
+            shadowColor: '#64748B',
+            shadowOffset: { width: 0, height: 4 },
+            shadowOpacity: 0.08,
+            shadowRadius: 6,
+            elevation: 3,
+        },
+        large: {
+            shadowColor: '#64748B',
+            shadowOffset: { width: 0, height: 10 },
+            shadowOpacity: 0.1,
+            shadowRadius: 15,
+            elevation: 5,
+        },
+    },
 };

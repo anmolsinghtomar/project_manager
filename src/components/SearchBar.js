@@ -3,10 +3,18 @@ import { View, TextInput, StyleSheet } from 'react-native';
 import { theme } from '../theme/theme';
 import { Ionicons } from '@expo/vector-icons';
 
-const SearchBar = ({ value, onChangeText, placeholder = "Search projects..." }) => {
+/**
+ * Search bar component with an icon.
+ */
+const SearchBar = ({ value, onChangeText, placeholder = 'Search projects...' }) => {
     return (
         <View style={styles.container}>
-            <Ionicons name="search" size={20} color={theme.colors.textSecondary} style={styles.icon} />
+            <Ionicons
+                name="search"
+                size={20}
+                color={theme.colors.textSecondary}
+                style={styles.icon}
+            />
             <TextInput
                 style={styles.input}
                 value={value}
@@ -22,12 +30,15 @@ const styles = StyleSheet.create({
     container: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#F0F0F0',
-        borderRadius: 10,
+        backgroundColor: theme.colors.card,
+        borderRadius: theme.borderRadius.full,
         paddingHorizontal: theme.spacing.m,
         marginHorizontal: theme.spacing.l,
-        marginVertical: theme.spacing.s,
-        height: 44,
+        marginBottom: theme.spacing.m,
+        height: 50,
+        ...theme.shadows.small,
+        borderWidth: 1,
+        borderColor: theme.colors.border,
     },
     icon: {
         marginRight: theme.spacing.s,
@@ -36,6 +47,7 @@ const styles = StyleSheet.create({
         flex: 1,
         ...theme.typography.body,
         color: theme.colors.textPrimary,
+        height: '100%',
     },
 });
 
